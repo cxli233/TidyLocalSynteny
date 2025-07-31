@@ -4,7 +4,7 @@ A Tidyverse-based workflow for local synteny visualization
 ![Example output](https://github.com/cxli233/TidyLocalSynteny/blob/main/Results/example1_2.png)
 
 * Author: Chenxin Li, Ph.D., Assistant Research Scientist at Department of Crop & Soil Sciences and Center for Applied Genetic Technologies, University of Georgia. 
-* Contact: [Chenxin.Li@uga.edu](Chenxin.Li@uga.edu) | [@ChenxinLi2](https://twitter.com/ChenxinLi2) | [@chenxinli2.bsky.social](https://bsky.app/profile/chenxinli2.bsky.social)
+* Contact: lichen27@msu.edu | [@chenxinli2.bsky.social](https://bsky.app/profile/chenxinli2.bsky.social)
 
 # Introduction
 This is a workflow to generate visualization for local synteny using Tidyverse in R. 
