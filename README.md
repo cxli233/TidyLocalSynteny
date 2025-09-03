@@ -3,7 +3,7 @@ A Tidyverse-based workflow for local synteny visualization
 
 ![Example output](https://github.com/cxli233/TidyLocalSynteny/blob/main/Results/example1_2.png)
 
-* Author: Chenxin Li, Ph.D., Assistant Research Scientist at Department of Crop & Soil Sciences and Center for Applied Genetic Technologies, University of Georgia. 
+* Author: Chenxin Li, Ph.D., Assistant Professor at Department of Plant Biology, Michigan State University.  
 * Contact: lichen27@msu.edu | [@chenxinli2.bsky.social](https://bsky.app/profile/chenxinli2.bsky.social)
 
 # Introduction
